@@ -1238,27 +1238,27 @@ dependencies = [
 
 [[package]]
 name = "cranelift-assembler-x64"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "80552083a2db143c5d951debe9f59a7d9f22084c70abe450fed5220060fa26c3"
+checksum = "f38bf5d4505bbdbb7b5703a5a9fe33479f1de3bfe5784848df0851c1d8e8964a"
 dependencies = [
  "cranelift-assembler-x64-meta",
 ]
 
 [[package]]
 name = "cranelift-assembler-x64-meta"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7cf84b7e5f0aa42cb0d55cabf01c520fdb70a50d8b572a841ee875083589d643"
+checksum = "e2306010ef312ac5b75914520f48f530ec1f9b2e5cde66535c99777e96b3b7ef"
 dependencies = [
  "cranelift-srcgen",
 ]
 
 [[package]]
 name = "cranelift-bforest"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "81d47ec2358cdbace0520ac212c003656b529f0c60e43fbbe9a331632cd9e8fc"
+checksum = "a2d5f61872f4d70c6b01c6daba211bdd13868ee0b037303f770d26a8c0f7ad2a"
 dependencies = [
  "cranelift-entity",
  "wasmtime-internal-core",
@@ -1266,9 +1266,9 @@ dependencies = [
 
 [[package]]
 name = "cranelift-bitset"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eebb94b54db96b26e387bc8c698823d83d9254d551a6ed846a60cebf62ed7135"
+checksum = "978c27ac4fc70edb3125e93822eeda4ddda09762004f3241d39d919bb4bde1ce"
 dependencies = [
  "serde",
  "serde_derive",
@@ -1277,9 +1277,9 @@ dependencies = [
 
 [[package]]
 name = "cranelift-codegen"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "be81b89cb7b186a26cf2014c312aeb17737da988b4444d16a0cb3424d637d44e"
+checksum = "3debb84e4a6d8799134b546cf2f6d7e23dad13e87cd590a8bd583c59bab9677f"
 dependencies = [
  "bumpalo",
  "cranelift-assembler-x64",
@@ -1308,9 +1308,9 @@ dependencies = [
 
 [[package]]
 name = "cranelift-codegen-meta"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb1b64a509c3814932fb9845ce8da835cd10d62c6c56dacfdcd9af389d3bf313"
+checksum = "9ba5da58e6613818d80a7df8f3db8a4a92660385071a01ecc81a94393132f9ca"
 dependencies = [
  "cranelift-assembler-x64-meta",
  "cranelift-codegen-shared",
@@ -1321,24 +1321,24 @@ dependencies = [
 
 [[package]]
 name = "cranelift-codegen-shared"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e667a0e9ed3bbbed0e7e52cd2dea85a645745b39f547097e2fca0bf317cac9df"
+checksum = "d551c69e6c47a3dcf7eb14311b33536cada4d77ada4b5c051f6691ff09f44e9c"
 
 [[package]]
 name = "cranelift-control"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a5fa7d5123705226a368b6b1c7b10f23036c35e8041ffdd5f6505790f5c31404"
+checksum = "a86cc0d0b3efcbc0b58f32b42e4a62fb7407564c5e73044afae9201670442cbb"
 dependencies = [
  "arbitrary",
 ]
 
 [[package]]
 name = "cranelift-entity"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a1bffb83ac1d7052691d1710ca8eb334d4fcaad363e589f2b89d38d97bda5776"
+checksum = "0198d1cbae8035d2c6b819bfcd76d8b70b48f9c576d8635ab68bbce47cf8015d"
 dependencies = [
  "cranelift-bitset",
  "serde",
@@ -1348,9 +1348,9 @@ dependencies = [
 
 [[package]]
 name = "cranelift-frontend"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1bc727c856bf57eae76c72ac4f9b1eaf49947a2b02f699798262fc8399557b7a"
+checksum = "a702f06f1c2ca8bf9f2d793a12353232f29c918ef894c053638d3bf096e66b54"
 dependencies = [
  "cranelift-codegen",
  "hashbrown 0.17.0",
@@ -1361,15 +1361,15 @@ dependencies = [
 
 [[package]]
 name = "cranelift-isle"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a92e743f35915d55cd3d3178aab483661f78c2f9274aa704f29be69e3789c5bd"
+checksum = "e5f395540ba008ebd90dcee392cf056cc7013af0e83e910a8cdf10efb1f2c70e"
 
 [[package]]
 name = "cranelift-native"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "127c50e5e2b2b97116d4e2c079db6ce29b07303cd1ab48a8bb4c2abbf16a7a68"
+checksum = "1a210a586bb6acdc3cca81e9b85f1f7fec52644d6b6225ac15eb49f1bb8f0ed0"
 dependencies = [
  "cranelift-codegen",
  "libc",
@@ -1379,9 +1379,9 @@ dependencies = [
 
 [[package]]
 name = "cranelift-srcgen"
-version = "0.137.1"
+version = "0.137.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6f34b169b8cbbaed2b4995205f1d02d7eac4b2771df5479255fe5483e1334a39"
+checksum = "b83f46d2bed8db39aaca16b85570e4da8f1e4b6ecf7df77bd18cf4452b42b014"
 
 [[package]]
 name = "crc32fast"
@@ -1756,7 +1756,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -1893,9 +1893,9 @@ checksum = "00b0228411908ca8685dba7fc2cdd70ec9990a6e753e89b6ac91a84c40fbaf4b"
 
 [[package]]
 name = "form_urlencoded"
-version = "1.2.2"
+version = "1.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf"
+checksum = "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e"
 dependencies = [
  "percent-encoding",
 ]
@@ -2480,7 +2480,7 @@ dependencies = [
  "libc",
  "percent-encoding",
  "pin-project-lite",
- "socket2 0.6.3",
+ "socket2 0.5.10",
  "system-configuration",
  "tokio",
  "tower-service",
@@ -3312,9 +3312,9 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "openssl"
-version = "0.10.79"
+version = "0.10.82"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bf0b434746ee2832f4f0baf10137e1cabb18cbe6912c69e2e33263c45250f542"
+checksum = "4de8111e94a56adca7ebfe6c365b6d42f99deb69b74b6becacd4204e2f193aa2"
 dependencies = [
  "bitflags",
  "cfg-if",
@@ -3358,9 +3358,9 @@ dependencies = [
 
 [[package]]
 name = "openssl-sys"
-version = "0.9.115"
+version = "0.9.118"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "158fe5b292746440aa6e7a7e690e55aeb72d41505e2804c23c6973ad0e9c9781"
+checksum = "19c413d6ec9ebaf5e1c829d355cb3e9f783778d700f135be0921d52fce3c60ae"
 dependencies = [
  "cc",
  "libc",
@@ -3879,9 +3879,9 @@ dependencies = [
 
 [[package]]
 name = "pulley-interpreter"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "64c66a82a3d48db9b7c2ba1307e06fcb81a35ba82952f58bc1bfb218321f7c0b"
+checksum = "b873aa99d158ccb3dda25ee63f58ecf6eacf9a2aade8a0fca5c19c3bad643e7b"
 dependencies = [
  "cranelift-bitset",
  "log",
@@ -3891,9 +3891,9 @@ dependencies = [
 
 [[package]]
 name = "pulley-macros"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "138a9a5997d9cba5e54c7c3b836d7164f2bfe0852c7e98d5835e1708d6efdf36"
+checksum = "6b0286e22b76b83345337f67713ab8e027968405edbb72de2fabfe36a61c6e0a"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3913,7 +3913,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls 0.23.46",
- "socket2 0.6.3",
+ "socket2 0.5.10",
  "thiserror 2.0.18",
  "tokio",
  "tracing",
@@ -3944,16 +3944,16 @@ dependencies = [
 
 [[package]]
 name = "quinn-udp"
-version = "0.5.14"
+version = "0.5.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "addec6a0dcad8a8d96a771f815f0eaf55f9d1805756410b39f5fa81332574cbd"
+checksum = "af66907df18639dcf4db56ca65490cabc4b27a97dbadd96f2926cca73298f016"
 dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.6.3",
+ "socket2 0.5.10",
  "tracing",
- "windows-sys 0.60.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -4476,7 +4476,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -4592,7 +4592,7 @@ dependencies = [
  "security-framework 3.7.0",
  "security-framework-sys",
  "webpki-root-certs",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -4817,9 +4817,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.149"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "83fc039473c5595ace860d8c4fafa220ff474b3fc6bfdb4293327f1a37e94d86"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -5017,8 +5017,8 @@ dependencies = [
 
 [[package]]
 name = "spin-app"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "serde",
@@ -5028,8 +5028,8 @@ dependencies = [
 
 [[package]]
 name = "spin-capabilities"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "wac-graph",
@@ -5039,8 +5039,8 @@ dependencies = [
 
 [[package]]
 name = "spin-common"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "clap",
@@ -5053,8 +5053,8 @@ dependencies = [
 
 [[package]]
 name = "spin-componentize"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "tracing",
@@ -5067,8 +5067,8 @@ dependencies = [
 
 [[package]]
 name = "spin-compose"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5087,8 +5087,8 @@ dependencies = [
 
 [[package]]
 name = "spin-connection-semaphore"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "spin-telemetry",
@@ -5098,8 +5098,8 @@ dependencies = [
 
 [[package]]
 name = "spin-core"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5126,8 +5126,8 @@ dependencies = [
 
 [[package]]
 name = "spin-expressions"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5138,8 +5138,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-key-value"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "serde",
@@ -5160,8 +5160,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-llm"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5180,8 +5180,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-otel"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "indexmap 2.14.0",
@@ -5199,8 +5199,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-http"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "bytes",
@@ -5235,8 +5235,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-mqtt"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "rumqttc",
@@ -5253,8 +5253,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-mysql"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "futures",
@@ -5276,8 +5276,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-networking"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "futures-util",
@@ -5304,8 +5304,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-pg"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "bytes",
@@ -5340,8 +5340,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-outbound-redis"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "opentelemetry-semantic-conventions",
@@ -5359,8 +5359,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-sqlite"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "async-trait",
  "opentelemetry-semantic-conventions",
@@ -5378,8 +5378,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-variables"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "spin-core",
  "spin-expressions",
@@ -5392,8 +5392,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factor-wasi"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "async-trait",
  "bytes",
@@ -5410,8 +5410,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factors"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "serde",
@@ -5424,8 +5424,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factors-derive"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -5434,8 +5434,8 @@ dependencies = [
 
 [[package]]
 name = "spin-factors-executor"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "spin-app",
@@ -5448,8 +5448,8 @@ dependencies = [
 
 [[package]]
 name = "spin-key-value-aws"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-once-cell",
@@ -5464,8 +5464,8 @@ dependencies = [
 
 [[package]]
 name = "spin-key-value-azure"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5481,8 +5481,8 @@ dependencies = [
 
 [[package]]
 name = "spin-key-value-redis"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "redis",
@@ -5495,8 +5495,8 @@ dependencies = [
 
 [[package]]
 name = "spin-key-value-spin"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "rusqlite",
@@ -5510,8 +5510,8 @@ dependencies = [
 
 [[package]]
 name = "spin-llm-remote-http"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "futures",
@@ -5525,8 +5525,8 @@ dependencies = [
 
 [[package]]
 name = "spin-locked-app"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5539,8 +5539,8 @@ dependencies = [
 
 [[package]]
 name = "spin-manifest"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "indexmap 2.14.0",
@@ -5576,8 +5576,8 @@ dependencies = [
 
 [[package]]
 name = "spin-outbound-networking-config"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "futures-util",
@@ -5592,13 +5592,13 @@ dependencies = [
 
 [[package]]
 name = "spin-resource-table"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 
 [[package]]
 name = "spin-runtime-config"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "serde",
@@ -5632,8 +5632,8 @@ dependencies = [
 
 [[package]]
 name = "spin-runtime-factors"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "clap",
@@ -5661,8 +5661,8 @@ dependencies = [
 
 [[package]]
 name = "spin-serde"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -5674,8 +5674,8 @@ dependencies = [
 
 [[package]]
 name = "spin-sqlite"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "serde",
  "spin-factor-sqlite",
@@ -5687,8 +5687,8 @@ dependencies = [
 
 [[package]]
 name = "spin-sqlite-inproc"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5702,8 +5702,8 @@ dependencies = [
 
 [[package]]
 name = "spin-sqlite-libsql"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -5715,8 +5715,8 @@ dependencies = [
 
 [[package]]
 name = "spin-telemetry"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "http 0.2.12",
@@ -5735,16 +5735,16 @@ dependencies = [
 
 [[package]]
 name = "spin-tls"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "rustls 0.23.46",
 ]
 
 [[package]]
 name = "spin-trigger"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "clap",
@@ -5773,8 +5773,8 @@ dependencies = [
 
 [[package]]
 name = "spin-variables-azure"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "azure_core 0.20.0",
  "azure_identity 0.20.0",
@@ -5788,8 +5788,8 @@ dependencies = [
 
 [[package]]
 name = "spin-variables-env"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "dotenvy",
  "serde",
@@ -5802,8 +5802,8 @@ dependencies = [
 
 [[package]]
 name = "spin-variables-static"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "serde",
  "serde_json",
@@ -5815,8 +5815,8 @@ dependencies = [
 
 [[package]]
 name = "spin-variables-vault"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "serde",
  "spin-expressions",
@@ -5827,8 +5827,8 @@ dependencies = [
 
 [[package]]
 name = "spin-wasi-async"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "spin-core",
@@ -5837,8 +5837,8 @@ dependencies = [
 
 [[package]]
 name = "spin-world"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -6009,7 +6009,7 @@ dependencies = [
  "getrandom 0.4.2",
  "once_cell",
  "rustix",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6023,8 +6023,8 @@ dependencies = [
 
 [[package]]
 name = "terminal"
-version = "4.3.0"
-source = "git+https://github.com/spinframework/spin?tag=v4.3.0#83b512fdf5a11783fde1d8546117b672fe9dd46e"
+version = "4.3.1"
+source = "git+https://github.com/spinframework/spin?tag=v4.3.1#33fa014886fa156ff160108343aca28d22a75554"
 dependencies = [
  "termcolor",
 ]
@@ -6580,7 +6580,7 @@ dependencies = [
 
 [[package]]
 name = "trigger-command"
-version = "0.7.7"
+version = "0.7.8"
 dependencies = [
  "anyhow",
  "clap",
@@ -6599,7 +6599,7 @@ dependencies = [
 
 [[package]]
 name = "trigger-cron"
-version = "0.6.7"
+version = "0.6.8"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -6618,7 +6618,7 @@ dependencies = [
 
 [[package]]
 name = "trigger-mqtt"
-version = "0.9.7"
+version = "0.9.8"
 dependencies = [
  "anyhow",
  "clap",
@@ -6641,7 +6641,7 @@ dependencies = [
 
 [[package]]
 name = "trigger-sqs"
-version = "0.14.7"
+version = "0.14.8"
 dependencies = [
  "anyhow",
  "aws-config",
@@ -6745,9 +6745,9 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "url"
-version = "2.5.8"
+version = "2.5.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed"
+checksum = "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a"
 dependencies = [
  "form_urlencoded",
  "idna",
@@ -7237,9 +7237,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fdfacce893df54d319b29720e79edb001cd1b48faaf78fdb3b9c608eaeeea29f"
+checksum = "3734a35a03318ab6d39220039e5cc754de6322241efa34247ce23034298e41e7"
 dependencies = [
  "addr2line",
  "async-trait",
@@ -7290,9 +7290,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-environ"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f79df81f2a5d7a1cb8b9eb35b4a2d7a8cb8e948bd3e5a1f79036c0094879275a"
+checksum = "b01f0cafa0c74744447476886ca1c0baa99c07d2002369140f5832fbef6fb1a5"
 dependencies = [
  "anyhow",
  "cpp_demangle",
@@ -7320,9 +7320,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-cache"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee31304d6e33265ac43eb24966801900a28a8161c10e035f5582db3bccf2a7e6"
+checksum = "1f6868abe40918dae497664a73dd73b645ac8a9a6375c5835134caf2c4e75938"
 dependencies = [
  "base64 0.22.1",
  "directories-next",
@@ -7340,9 +7340,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-component-macro"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "61479c89e12c716cc7a962e68574c01f3cf8bfd27fbeb6fc477b27b5096b8350"
+checksum = "6955f9465d6d4847af2b0d73814e1ecf849d4c7cc016ce3aecff613fff428eaa"
 dependencies = [
  "anyhow",
  "proc-macro2",
@@ -7355,15 +7355,15 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-component-util"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "33c2836b127721e0abdc3490545cdc6d5269d1050a19a4057909901c16e1b781"
+checksum = "37825b5597cb8e708468dcb3529b421e1de90eed8cc2e61448c6df210294bfb3"
 
 [[package]]
 name = "wasmtime-internal-core"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e765a08b721bf2b2e5cbd3e9365a71b497d57fc5e8b2cf73ddf12d85d502d7fa"
+checksum = "50c48d3a7d53cd72b149ef54031783c7b66cbdf9fc4bc3b264e63992fb4051d9"
 dependencies = [
  "anyhow",
  "hashbrown 0.17.0",
@@ -7373,9 +7373,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-cranelift"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25e8f190dd62c021d278ab0bd4afab06426844831d6a35dc369835754ad997d4"
+checksum = "a5e555b7c6bcd18267698e51d4e713b2a51c599502f3d1988fbc4dbef8a7dbd1"
 dependencies = [
  "cranelift-codegen",
  "cranelift-control",
@@ -7399,9 +7399,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-fiber"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6326d47c759c0478489a034f1282a6f516ce97594f9af785539697d03add17ec"
+checksum = "68fd76f217ab62fe7058bf13adb41596662f8dce3020768a86996032ac35b235"
 dependencies = [
  "cc",
  "libc",
@@ -7413,9 +7413,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-jit-debug"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9b78d046468d9aaf81e97954165369693084f43e313daad47f959b1169d596d3"
+checksum = "d9d6ff8c3cdd29e7021429bb09a5952d37866a7ed9c1ad0929252c374000c44c"
 dependencies = [
  "cc",
  "object",
@@ -7425,9 +7425,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-jit-icache-coherence"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ac3e5f3cb3fdc12489163dc60741696dddb32c9ed0662ff59c8dfb177ffd7a07"
+checksum = "0d8175e665e809047c26c5cb1b8b077c3f10cc450adcef5d845ed1a6b708885a"
 dependencies = [
  "libc",
  "wasmtime-internal-core",
@@ -7436,9 +7436,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-unwinder"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bbf9357720c1477c43f88dace11923737e8aa87abe5f46f90e23c93a2a0fb3fe"
+checksum = "8990417ef2011a2155be1884af6f5f2f9f2773e2e11be3e88592c85cc74f84a2"
 dependencies = [
  "cranelift-codegen",
  "log",
@@ -7448,9 +7448,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-versioned-export-macros"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce7c663ad018cc86ce824e21b35b8bed9877ee9ca6af8ef8672e28852450392e"
+checksum = "fc87bd20576bd108d1496af1c1f6fdbb3cc6a57a0a98a1c3c54352b93e38362f"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -7459,9 +7459,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-internal-wit-bindgen"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6df6397ebf5957c9d9c6001b7d9cd1586113f3556e7d1f9e0457c7166cf0a1da"
+checksum = "9df043d344931ab64bacf4c9c8788fce6d8952bbb60f5d3f4a178e361885c1df"
 dependencies = [
  "anyhow",
  "bitflags",
@@ -7473,9 +7473,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-wasi"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fdc6ef7dfa261eda94e66b547cb93cced2d25eb7ea19f6621a5dfc42cb39fcae"
+checksum = "b66a83b8e93b4c59ba6a601a2286b9fa007e7733afe15990888d959a9119adcf"
 dependencies = [
  "async-trait",
  "bitflags",
@@ -7496,9 +7496,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-wasi-http"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b8dcf39dbdea6ced0c3a727b1815ae163828b01b053e04c0af388429b3961eeb"
+checksum = "48ee93940038d6a7a4528a6c6e9a8ff9a57949d57772eace1c86d602e5181aac"
 dependencies = [
  "async-trait",
  "bytes",
@@ -7522,9 +7522,9 @@ dependencies = [
 
 [[package]]
 name = "wasmtime-wasi-io"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9828eddc4b35d0d91a2f7ea3ff7c72b67808ece7bb2663eed0b17e480285897e"
+checksum = "e1b97b4c261b31faeac569dd1952da35c97add845b85541f878a6821c22b9372"
 dependencies = [
  "async-trait",
  "bytes",
@@ -7626,9 +7626,9 @@ dependencies = [
 
 [[package]]
 name = "wiggle"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8c29596a5aa1a8356a7b45d099f0317dddac51e9a7424ead062cd84d13c64064"
+checksum = "c2fb8862875fa0a32d72821efbc67a6e96c749dc7cdf15279159fdfdd004ea6a"
 dependencies = [
  "bitflags",
  "thiserror 2.0.18",
@@ -7640,9 +7640,9 @@ dependencies = [
 
 [[package]]
 name = "wiggle-generate"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed5dfb60b3495abb891675ab46933e5168140d87eb3a21a412360daa47c52896"
+checksum = "68770a55a69a57ad0c39325d3288c760baab5f373a367b9a4adb8f94e96bc279"
 dependencies = [
  "heck",
  "proc-macro2",
@@ -7654,9 +7654,9 @@ dependencies = [
 
 [[package]]
 name = "wiggle-macro"
-version = "50.0.1"
+version = "50.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a99a153f98fec1f3c6d33d7f22ed294686ad817be10b7890c669a5d63c9b40e4"
+checksum = "29e0e5d7520e8e024193280ace78276a05120bc297c878faa0cd4a81e89b0d3a"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -7686,7 +7686,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -7785,15 +7785,6 @@ dependencies = [
 
 [[package]]
 name = "windows-sys"
-version = "0.60.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f2f500e4d28234f72040990ec9d39e3a6b950f9f22d3dba18416c35882612bcb"
-dependencies = [
- "windows-targets 0.53.5",
-]
-
-[[package]]
-name = "windows-sys"
 version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
@@ -7825,28 +7816,11 @@ dependencies = [
  "windows_aarch64_gnullvm 0.52.6",
  "windows_aarch64_msvc 0.52.6",
  "windows_i686_gnu 0.52.6",
- "windows_i686_gnullvm 0.52.6",
+ "windows_i686_gnullvm",
  "windows_i686_msvc 0.52.6",
  "windows_x86_64_gnu 0.52.6",
  "windows_x86_64_gnullvm 0.52.6",
  "windows_x86_64_msvc 0.52.6",
-]
-
-[[package]]
-name = "windows-targets"
-version = "0.53.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4945f9f551b88e0d65f3db0bc25c33b8acea4d9e41163edf90dcd0b19f9069f3"
-dependencies = [
- "windows-link",
- "windows_aarch64_gnullvm 0.53.1",
- "windows_aarch64_msvc 0.53.1",
- "windows_i686_gnu 0.53.1",
- "windows_i686_gnullvm 0.53.1",
- "windows_i686_msvc 0.53.1",
- "windows_x86_64_gnu 0.53.1",
- "windows_x86_64_gnullvm 0.53.1",
- "windows_x86_64_msvc 0.53.1",
 ]
 
 [[package]]
@@ -7862,12 +7836,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32a4622180e7a0ec044bb555404c800bc9fd9ec262ec147edd5989ccd0c02cd3"
 
 [[package]]
-name = "windows_aarch64_gnullvm"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a9d8416fa8b42f5c947f8482c43e7d89e73a173cead56d044f6a56104a6d1b53"
-
-[[package]]
 name = "windows_aarch64_msvc"
 version = "0.42.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7878,12 +7846,6 @@ name = "windows_aarch64_msvc"
 version = "0.52.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "09ec2a7bb152e2252b53fa7803150007879548bc709c039df7627cabbd05d469"
-
-[[package]]
-name = "windows_aarch64_msvc"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b9d782e804c2f632e395708e99a94275910eb9100b2114651e04744e9b125006"
 
 [[package]]
 name = "windows_i686_gnu"
@@ -7898,22 +7860,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8e9b5ad5ab802e97eb8e295ac6720e509ee4c243f69d781394014ebfe8bbfa0b"
 
 [[package]]
-name = "windows_i686_gnu"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "960e6da069d81e09becb0ca57a65220ddff016ff2d6af6a223cf372a506593a3"
-
-[[package]]
 name = "windows_i686_gnullvm"
 version = "0.52.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0eee52d38c090b3caa76c563b86c3a4bd71ef1a819287c19d586d7334ae8ed66"
-
-[[package]]
-name = "windows_i686_gnullvm"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fa7359d10048f68ab8b09fa71c3daccfb0e9b559aed648a8f95469c27057180c"
 
 [[package]]
 name = "windows_i686_msvc"
@@ -7928,12 +7878,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66"
 
 [[package]]
-name = "windows_i686_msvc"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1e7ac75179f18232fe9c285163565a57ef8d3c89254a30685b57d83a38d326c2"
-
-[[package]]
 name = "windows_x86_64_gnu"
 version = "0.42.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7944,12 +7888,6 @@ name = "windows_x86_64_gnu"
 version = "0.52.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "147a5c80aabfbf0c7d901cb5895d1de30ef2907eb21fbbab29ca94c5b08b1a78"
-
-[[package]]
-name = "windows_x86_64_gnu"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9c3842cdd74a865a8066ab39c8a7a473c0778a3f29370b5fd6b4b9aa7df4a499"
 
 [[package]]
 name = "windows_x86_64_gnullvm"
@@ -7964,12 +7902,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "24d5b23dc417412679681396f2b49f3de8c1473deb516bd34410872eff51ed0d"
 
 [[package]]
-name = "windows_x86_64_gnullvm"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0ffa179e2d07eee8ad8f57493436566c7cc30ac536a3379fdf008f47f6bb7ae1"
-
-[[package]]
 name = "windows_x86_64_msvc"
 version = "0.42.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7980,12 +7912,6 @@ name = "windows_x86_64_msvc"
 version = "0.52.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
-
-[[package]]
-name = "windows_x86_64_msvc"
-version = "0.53.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d6bbff5f0aada427a1e5a6da5f1f98158182f26556f345ac9e04d36d0ebed650"
 
 [[package]]
 name = "winnow"
