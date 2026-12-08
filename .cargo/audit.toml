@@ -19,4 +19,7 @@ ignore = [
     "RUSTSEC-2026-0346",
     "RUSTSEC-2026-0349",
     "RUSTSEC-2026-0382",
+    # libsqlite3-sys 0.32 (rusqlite 0.34, via Spin's key-value-spin). Fix requires libsqlite3-sys >= 0.39,
+    # a semver-breaking upgrade that must happen in Spin. Remove once Spin bumps rusqlite.
+    "RUSTSEC-2026-0459",
 ]
