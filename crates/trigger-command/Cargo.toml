@@ -1,6 +1,6 @@
 [package]
 name = "trigger-command"
-version = "0.7.8"
+version = "0.7.9"
 authors.workspace = true
 edition.workspace = true
 rust-version.workspace = true
